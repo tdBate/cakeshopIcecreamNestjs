@@ -3,10 +3,9 @@ import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
 import { ConfigModule } from '@nestjs/config';
 import { CakesModule } from './cakes/cakes.module.js';
-import { IcecreamModule } from './icecream/icecream.module.js';
 
 @Module({
-  imports: [ConfigModule.forRoot({ isGlobal: true }), CakesModule, IcecreamModule],
+  imports: [ConfigModule.forRoot({ isGlobal: true }), CakesModule],
   controllers: [AppController],
   providers: [AppService],
 })
